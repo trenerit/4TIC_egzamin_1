@@ -1,7 +1,65 @@
-.box {
+* {
+    font-family: "Bookman Old Style";
+    box-sizing: border-box;
+}
+
+body {
+    background-color: AliceBlue;
+}
+
+header, footer {
+    background-color: skyblue;
+    margin: 1px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+main {
     display: flex;
 }
 
+.box {
+    /* display: flex; */
+    width: 90%;
+}
+
 .box2 {
-    display: flex;
+    display: flex; 
+}
+
+nav {
+    width: 100%;
+}
+
+aside {
+    width: 10%;
+    overflow: hidden;
+    height: 700px;
+}
+
+aside img {
+    width: 100%;
+}
+
+section {
+    width: 50%;
+    height: 640px;
+    padding: 40px;
+}
+
+span {
+    font-size: 200%;
+    cursor: pointer;
+}
+
+button {
+    background-color: SkyBlue;
+    width: 45%;
+    border-radius: 15px;
+    padding: 15px 40px;
+    margin: 3px 2%;
+}
+
+input, select {
+    margin: 3px;
 }

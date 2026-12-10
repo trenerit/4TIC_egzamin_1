@@ -14,8 +14,8 @@
         
         <div class="box">
             <nav>
-                <button>Uczestnik</button>
-                <button>Rezerwacja</button>
+                <button id="btn1" onclick="uczestnik()">Uczestnik</button>
+                <button id="btn2" onclick="rezerwacja()">Rezerwacja</button>
             </nav>
             <div class="box2">
                 <section class="section1">
@@ -29,7 +29,35 @@
                         <a href="wycieczki.html">Do strony głównej</a>
                     </p>
                 </section>
-                <section class="section2"></section>
+                <section class="section2">
+                    <h2>Dane rezerwacji</h2>
+                    <span id="prev">&lt;&lt;</span>
+                    <img id="photoPlace" src="1.jpg" alt="wycieczka">
+                    <span id="next">&gt;&gt;</span>
+                    
+                    <h4>Barcelona</h4>
+                    
+                    <label for="liuczba">liczba osób</label>
+                    <input type="number" id="liczba" value="2" min="1" max="4" disabled>
+
+                    <label for="miejsce">Miejsce wylotu</label>
+                    <select id="miejsce" disabled>
+                        <option value="Warszawa">Warszawa</option>
+                        <option value="Kraków">Kraków</option>
+                        <option value="Wrocław">Wrocław</option>
+                    </select>
+                    
+                    <label for="sniadania">Śniadania</label>
+                    <input type="radio" name="gr1" id="sniadania" checked disabled>
+                    
+                    <label for="ok">Obiado kolacje</label>
+                    <input type="radio" name="gr1" id="ok" disabled>
+                    
+                    <label for="all">All</label>
+                    <input type="radio" name="gr1" id="all" disabled>
+
+                    <button>Sprawdź cenę</button>
+                </section>
             </div>
         </div>
         
@@ -46,6 +74,9 @@
         </aside>
 
     </main>
-    <footer></footer>
+    <footer>
+        <p>Numer zdającego: 00000000000</p>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
